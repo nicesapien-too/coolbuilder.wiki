@@ -1,4 +1,3 @@
-# File Structure
 ## name
 ```javascript
 const name = "Nice";
